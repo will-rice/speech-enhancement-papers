@@ -9,16 +9,18 @@ https://www.alphaxiv.org/shared/folder/01a08d8c-e1fe-736a-b232-c6a6ae947202
 
 # Papers
 
-The 30 most recent of 1842 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1844 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                         | Source |
 | ------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-04T11:40:00+00:00 | arxiv:2612.07338v1 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](papers/arxiv-2612-07338v1--69067d146ea5.md)                                                   | arxiv  |
 | 2026-12-01T14:28:23+00:00 | arxiv:2612.01910v1 | [Noise Disentanglement via Cross-Reconstruction for Noise-Robust Speaker Verification](papers/arxiv-2612-01910v1--cab5507447e0.md)                                                            | arxiv  |
 | 2026-12-01T10:25:19+00:00 | arxiv:2612.01480v1 | [DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing](papers/arxiv-2612-01480v1--c727a994d82d.md)                                                | arxiv  |
 | 2026-11-30T11:47:18+00:00 | arxiv:2611.40966v1 | [Miles Per Gallon: Efficiency Metrics & Preliminary Benchmarking Results for Very Efficient Low Latency Speech Enhancement](papers/arxiv-2611-40966v1--0778dab5cd7a.md)                       | arxiv  |
 | 2026-11-29T16:17:30+00:00 | arxiv:2611.39824v2 | [MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement](papers/arxiv-2611-39824v2--e401f9a0c5e3.md)                | arxiv  |
 | 2026-11-28T16:32:03+00:00 | arxiv:2611.38961v1 | [A Dynamic Knowledge Distillation Framework for Mitigating Spatial Ambiguity in Lightweight Dual-Channel Speech Enhancement](papers/arxiv-2611-38961v1--0816b3027407.md)                      | arxiv  |
 | 2026-11-24T16:29:52+00:00 | arxiv:2611.32910v1 | [Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking](papers/arxiv-2611-32910v1--32a72d006949.md)                                  | arxiv  |
+| 2026-11-22T15:12:18+00:00 | arxiv:2612.08104v1 | [Do We Need Autoregression for Token-Based Speech Enhancement?](papers/arxiv-2612-08104v1--dcad4287f5d2.md)                                                                                   | arxiv  |
 | 2026-11-17T11:45:52+00:00 | arxiv:2611.22628v1 | [Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement](papers/arxiv-2611-22628v1--bf5b6f50b312.md)                                                        | arxiv  |
 | 2026-11-17T11:35:20+00:00 | arxiv:2611.22620v1 | [Personalized Causal Low-Bitrate Coded Speech Restoration with Speaker Embeddings](papers/arxiv-2611-22620v1--b3fd1f0c010e.md)                                                                | arxiv  |
 | 2026-11-09T21:14:56+00:00 | arxiv:2611.13243v1 | [GigaEdge Spench: An SDK for Practical Streaming Speech Enhancement](papers/arxiv-2611-13243v1--0e75f0663bf0.md)                                                                              | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 1842 papers. Every paper is listed in [papers.csv](papers.
 | 2026-10-16T04:52:26+00:00 | arxiv:2610.22936v1 | [AcousticAgent: A Floorplan-Centric Simulation Platform for Distributed Multi-Room Speech Processing](papers/arxiv-2610-22936v1--6764326214b6.md)                                             | arxiv  |
 | 2026-10-15T12:52:59+00:00 | arxiv:2610.21803v1 | [Rethinking Batch Composition: Promoting Feature Diversity for Speech Enhancement](papers/arxiv-2610-21803v1--bd054c488de1.md)                                                                | arxiv  |
 | 2026-10-15T12:30:11+00:00 | arxiv:2610.21773v1 | [CF-AVSS: A Coarse-to-Fine Audio-Visual Speech Separation Framework with Target-Speaker Refinement and Post-Fusion for Real-World AVSE Challenge](papers/arxiv-2610-21773v1--461d9a09464d.md) | arxiv  |
-| 2026-10-14T19:54:17+00:00 | arxiv:2610.20863v1 | [SNOAR: Self-training with Noise filtering, Observation adding, and Remixing for Speech Denoising Without Clean References](papers/arxiv-2610-20863v1--9faefd9b396f.md)                       | arxiv  |
-| 2026-10-13T04:47:07+00:00 | arxiv:2610.17716v1 | [Multimodal Contrastive Representation Learning Based Voice Conversion for Electrolaryngeal Speech Enhancement](papers/arxiv-2610-17716v1--20d379917c15.md)                                   | arxiv  |
 
 <!-- papers-index:end -->
 
