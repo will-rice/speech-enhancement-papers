@@ -1,0 +1,265 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+    xmlns:latexdraw="http://latexdraw.sourceforge.net/namespaces/latexdraw"
+    version="1.1" baseProfile="full">
+    <g>
+        <g latexdraw:type="joinedLines" id="id427412277">
+            <polyline points="700.0,300.0 760.0,300.0 "
+                stroke-width="2.0" stroke="black" latexdraw:rotationAngle="0.0"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id1367456962">
+            <polyline points="740.0,260.0 760.0,300.0 "
+                stroke-width="2.0" stroke="black" latexdraw:rotationAngle="0.0"/>
+        </g>
+        <g latexdraw:type="bezierCurve" id="id563056836">
+            <path
+                d="M 230.0 200.0 C 260.0 170.0 340.0 170.0 370.0 200.0 "
+                stroke-width="2.0" stroke="black" fill="none"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-563056836)"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id1102217767">
+            <polyline points="160.0,280.0 200.0,280.0 "
+                stroke-width="2.0" stroke="black"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-1102217767)"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id1693300647">
+            <rect x="121.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id723322115">
+            <rect x="221.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id1405328342">
+            <rect x="241.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id912444746">
+            <rect x="341.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id1902062256">
+            <rect x="361.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id57554185">
+            <rect x="381.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id1575728548">
+            <rect x="481.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id959085500">
+            <polyline points="280.0,280.0 320.0,280.0 "
+                stroke-width="2.0" stroke="black"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-959085500)"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id618675640">
+            <polyline points="420.0,280.0 460.0,280.0 "
+                stroke-width="2.0" stroke="black"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-618675640)"/>
+        </g>
+        <g latexdraw:type="bezierCurve" id="id1930658968">
+            <path
+                d="M 130.0 200.0 C 160.0 170.0 220.0 170.0 250.0 200.0 "
+                stroke-width="2.0" stroke="black" fill="none"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-1930658968)"/>
+        </g>
+        <g latexdraw:type="bezierCurve" id="id1163788974">
+            <path
+                d="M 130.0 200.0 C 180.0 150.0 340.0 150.0 390.0 200.0 "
+                stroke-width="2.0" stroke="black" fill="none"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-1163788974)"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id1144665520">
+            <polyline points="520.0,210.0 560.0,210.0 "
+                stroke-width="2.0" stroke="black"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-1144665520)"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id638763301">
+            <polyline points="520.0,270.0 560.0,270.0 "
+                stroke-width="2.0" stroke="black"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-638763301)"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id173268427">
+            <polyline points="520.0,350.0 650.0,350.0 "
+                stroke-width="2.0" stroke="black"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-173268427)"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id1320436672">
+            <rect x="567.6666666666667" y="184.33333333333334"
+                width="14.666666666666629" height="48.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id1245513202">
+            <rect x="671.0" y="271.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id621892357">
+            <rect x="567.6666666666667" y="244.33333333333334"
+                width="14.666666666666629" height="48.00000000000003"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id2029595169">
+            <polyline points="590.0,210.0 630.0,230.0 "
+                stroke-width="2.0" stroke="black" latexdraw:rotationAngle="0.0"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id593616807">
+            <polyline points="590.0,270.0 630.0,250.0 "
+                stroke-width="2.0" stroke="black" latexdraw:rotationAngle="0.0"/>
+        </g>
+        <g latexdraw:type="circle" id="id85356680">
+            <circle cx="641.6666666666667" cy="241.66666666666669"
+                r="15.666666666666629" latexdraw:borderPos="outer"
+                stroke-width="2.0" stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="dot" id="id498535439" latexdraw:size="3.0"
+            latexdraw:dotShape="*" latexdraw:position="641.6666666666667 241.66666666666669">
+            <path
+                d="M 643.0512820512821 241.66666666666669 C 643.0512820512821 242.43136862797087 642.431368627971 243.05128205128207 641.6666666666667 243.05128205128207 C 640.9019647053626 243.05128205128207 640.2820512820514 242.43136862797087 640.2820512820514 241.66666666666669 C 640.2820512820514 240.9019647053625 640.9019647053626 240.2820512820513 641.6666666666667 240.2820512820513 C 642.431368627971 240.2820512820513 643.0512820512821 240.9019647053625 643.0512820512821 241.66666666666669 z "
+                fill="black" stroke-linecap="square"
+                stroke-linejoin="butt" stroke-width="0.1875"
+                stroke-miterlimit="10.0" stroke-dashoffset="0.0" stroke="black"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id1622664293">
+            <polyline
+                points="658.3333333333334,241.66666666666669 691.6666666666667,241.66666666666669 "
+                stroke-width="2.0" stroke="black" latexdraw:rotationAngle="0.0"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id1179304617">
+            <rect x="692.6666666666667" y="226.0"
+                width="81.33333333333326" height="31.33333333333337"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="text" id="id1967906427" fill="black" latexdraw:position="bl">
+            <text x="693.0" y="247.33333333333334">{\large \fontfamily{ptm} softmax}</text>
+        </g>
+        <g latexdraw:type="circle" id="id704076169">
+            <circle cx="761.6666666666667" cy="301.6666666666667"
+                r="15.666666666666629" latexdraw:borderPos="outer"
+                stroke-width="2.0" stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="dot" id="id1210214523" latexdraw:size="3.0"
+            latexdraw:dotShape="*" latexdraw:position="761.6666666666667 301.6666666666667">
+            <path
+                d="M 763.0512820512821 301.6666666666667 C 763.0512820512821 302.43136862797087 762.431368627971 303.0512820512821 761.6666666666667 303.0512820512821 C 760.9019647053626 303.0512820512821 760.2820512820514 302.43136862797087 760.2820512820514 301.6666666666667 C 760.2820512820514 300.90196470536256 760.9019647053626 300.2820512820513 761.6666666666667 300.2820512820513 C 762.431368627971 300.2820512820513 763.0512820512821 300.90196470536256 763.0512820512821 301.6666666666667 z "
+                fill="black" stroke-linecap="square"
+                stroke-linejoin="butt" stroke-width="0.1875"
+                stroke-miterlimit="10.0" stroke-dashoffset="0.0" stroke="black"/>
+        </g>
+        <g latexdraw:type="joinedLines" id="id1386120973">
+            <polyline points="780.0,300.0 820.0,300.0 "
+                stroke-width="2.0" stroke="black" latexdraw:rotationAngle="0.0"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id946784544">
+            <rect x="831.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="bezierCurve" id="id1108020667">
+            <path
+                d="M 490.0 200.0 C 540.0 150.0 810.0 150.0 860.0 200.0 "
+                stroke-width="2.0" stroke="black" fill="none"
+                latexdraw:rotationAngle="0.0" marker-end="url(#arrow1-1108020667)"/>
+        </g>
+        <g latexdraw:type="rectangle" id="id1075564617">
+            <rect x="851.0" y="201.0" width="18.0" height="158.0"
+                latexdraw:borderPos="outer" stroke-width="2.0"
+                stroke="black" fill="white"/>
+        </g>
+        <g latexdraw:type="text" id="id554076274" fill="black" latexdraw:position="bl">
+            <text x="700.0" y="420.0">{\large \fontfamily{ptm} values}</text>
+        </g>
+        <g latexdraw:type="text" id="id902694406" fill="black" latexdraw:position="bl">
+            <text x="590.0" y="290.0">{\large \fontfamily{ptm} query}</text>
+        </g>
+        <g latexdraw:type="text" id="id18573151" fill="black" latexdraw:position="bl">
+            <text x="590.0" y="200.0">{\large \fontfamily{ptm} key}</text>
+        </g>
+    </g>
+    <defs>
+        <marker overflow="visible" orient="auto" id="arrow1-563056836">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-1102217767">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-959085500">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-618675640">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-1930658968">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-1163788974">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-1144665520">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-638763301">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-173268427">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+        <marker overflow="visible" orient="auto" id="arrow1-1108020667">
+            <path
+                d="M 0.0 0.0 L -4.652083333333334 1.6614583333333335 L -4.652083333333334 0.0 L -4.652083333333334 -1.6614583333333335 z "
+                latexdraw:arrSizeNum="2.0" fill="black"/>
+        </marker>
+    </defs>
+    <metadata>
+        <latexdraw:metadata>
+            <latexdraw:latexIncludes/>
+            <latexdraw:displayXScale>true</latexdraw:displayXScale>
+            <latexdraw:displayYScale>true</latexdraw:displayYScale>
+            <latexdraw:unit>CM</latexdraw:unit>
+            <latexdraw:zoom>1.0</latexdraw:zoom>
+            <latexdraw:magneticGridStyle>CUSTOMISED</latexdraw:magneticGridStyle>
+            <latexdraw:gridGap>20</latexdraw:gridGap>
+            <latexdraw:magneticGrid>true</latexdraw:magneticGrid>
+            <latexdraw:version>3.3.9</latexdraw:version>
+            <latexdraw:size>
+                <latexdraw:width>1440</latexdraw:width>
+                <latexdraw:height>843</latexdraw:height>
+            </latexdraw:size>
+            <latexdraw:position>
+                <latexdraw:x>0.0</latexdraw:x>
+                <latexdraw:y>23.0</latexdraw:y>
+            </latexdraw:position>
+        </latexdraw:metadata>
+    </metadata>
+</svg>

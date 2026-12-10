@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100.00" height="100.00" overflow="visible"><g transform="translate(0,100.00) scale(1,-1)"><g transform="translate(-229.69,134.22)"><g transform="translate(0,9.56) scale(1,-1)"><foreignobject width="18.73" height="8.24" overflow="visible"><math mode="inline" tex="M_{s}" text="M _ s" xml:id="S10.F18.pic1.m1">
+                  <xmath xml:id="S10.F18.pic1.m1.1">
+                    <xmapp xml:id="S10.F18.pic1.m1.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">M</xmtok>
+                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-229.69,37.36)"><g transform="translate(0,9.56) scale(1,-1)"><foreignobject width="17.80" height="8.24" overflow="visible"><math mode="inline" tex="M_{t}" text="M _ t" xml:id="S10.F18.pic1.m2">
+                  <xmath xml:id="S10.F18.pic1.m2.1">
+                    <xmapp xml:id="S10.F18.pic1.m2.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">M</xmtok>
+                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-106.54,37.36)"><g transform="translate(0,8.24) scale(1,-1)"><foreignobject width="10.49" height="8.24" overflow="visible"><math mode="inline" tex="D" text="D" xml:id="S10.F18.pic1.m3">
+                  <xmath xml:id="S10.F18.pic1.m3.1">
+                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">D</xmtok>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-106.54,134.22)"><g transform="translate(0,8.24) scale(1,-1)"><foreignobject width="9.56" height="8.24" overflow="visible"><math mode="inline" tex="C" text="C" xml:id="S10.F18.pic1.m4">
+                  <xmath xml:id="S10.F18.pic1.m4.1">
+                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">C</xmtok>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-304.41,141.14)"><g transform="translate(0,10.63) scale(1,-1)"><foreignobject width="37.06" height="8.24" overflow="visible"><math mode="inline" tex="\mathbf{X}_{s},Y_{s}" text="list@(X _ s, Y _ s)" xml:id="S10.F18.pic1.m5">
+                  <xmath xml:id="S10.F18.pic1.m5.3">
+                    <xmdual xml:id="S10.F18.pic1.m5.3.1">
+                      <xmapp xml:id="S10.F18.pic1.m5.3.1.1">
+                        <xmtok meaning="list"></xmtok>
+                        <xmref idref="S10.F18.pic1.m5.1" xml:id="S10.F18.pic1.m5.3.1.1.2"></xmref>
+                        <xmref idref="S10.F18.pic1.m5.2" xml:id="S10.F18.pic1.m5.3.1.1.3"></xmref>
+                      </xmapp>
+                      <xmwrap xml:id="S10.F18.pic1.m5.3.1.2">
+                        <xmapp xml:id="S10.F18.pic1.m5.1">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="bold" fontsize="90%" role="UNKNOWN">X</xmtok>
+                          <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                        </xmapp>
+                        <xmtok fontsize="90%" role="PUNCT">,</xmtok>
+                        <xmapp xml:id="S10.F18.pic1.m5.2">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="italic" fontsize="90%" role="UNKNOWN">Y</xmtok>
+                          <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                        </xmapp>
+                      </xmwrap>
+                    </xmdual>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-297.5,48.43)"><g transform="translate(0,9.56) scale(1,-1)"><foreignobject width="15.28" height="8.24" overflow="visible"><math mode="inline" tex="\mathbf{X}_{t}" text="X _ t" xml:id="S10.F18.pic1.m6">
+                  <xmath xml:id="S10.F18.pic1.m6.1">
+                    <xmapp xml:id="S10.F18.pic1.m6.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmtok font="bold" fontsize="90%" role="UNKNOWN">X</xmtok>
+                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-334.86,85.79)"><g transform="translate(0,12.09) scale(1,-1)"><foreignobject width="84.88" height="9.03" overflow="visible"><math mode="inline" tex="p_{s}(\mathbf{x},y)\!\!\neq\!\!p_{t}(\mathbf{x},y)" text="p _ s * vector@(x, y) not-equals p _ t * vector@(x, y)" xml:id="S10.F18.pic1.m7">
+                  <xmath xml:id="S10.F18.pic1.m7.5">
+                    <xmapp xml:id="S10.F18.pic1.m7.5.1">
+                      <xmtok fontsize="90%" meaning="not-equals" name="neq" role="RELOP" rpadding="-3.0pt">≠</xmtok>
+                      <xmapp xml:id="S10.F18.pic1.m7.5.1.2">
+                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                        <xmapp xml:id="S10.F18.pic1.m7.5.1.2.2">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="italic" fontsize="90%" role="UNKNOWN">p</xmtok>
+                          <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                        </xmapp>
+                        <xmdual xml:id="S10.F18.pic1.m7.5.1.2.3">
+                          <xmapp xml:id="S10.F18.pic1.m7.5.1.2.3.1">
+                            <xmtok meaning="vector"></xmtok>
+                            <xmref idref="S10.F18.pic1.m7.1" xml:id="S10.F18.pic1.m7.5.1.2.3.1.2"></xmref>
+                            <xmref idref="S10.F18.pic1.m7.2" xml:id="S10.F18.pic1.m7.5.1.2.3.1.3"></xmref>
+                          </xmapp>
+                          <xmwrap xml:id="S10.F18.pic1.m7.5.1.2.3.2">
+                            <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                            <xmtok font="bold" fontsize="90%" role="UNKNOWN" xml:id="S10.F18.pic1.m7.1">x</xmtok>
+                            <xmtok fontsize="90%" role="PUNCT">,</xmtok>
+                            <xmtok font="italic" fontsize="90%" role="UNKNOWN" xml:id="S10.F18.pic1.m7.2">y</xmtok>
+                            <xmtok fontsize="90%" role="CLOSE" rpadding="-3.0pt" stretchy="false">)</xmtok>
+                          </xmwrap>
+                        </xmdual>
+                      </xmapp>
+                      <xmapp xml:id="S10.F18.pic1.m7.5.1.3">
+                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                        <xmapp xml:id="S10.F18.pic1.m7.5.1.3.2">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="italic" fontsize="90%" role="UNKNOWN">p</xmtok>
+                          <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                        </xmapp>
+                        <xmdual xml:id="S10.F18.pic1.m7.5.1.3.3">
+                          <xmapp xml:id="S10.F18.pic1.m7.5.1.3.3.1">
+                            <xmtok meaning="vector"></xmtok>
+                            <xmref idref="S10.F18.pic1.m7.3" xml:id="S10.F18.pic1.m7.5.1.3.3.1.2"></xmref>
+                            <xmref idref="S10.F18.pic1.m7.4" xml:id="S10.F18.pic1.m7.5.1.3.3.1.3"></xmref>
+                          </xmapp>
+                          <xmwrap xml:id="S10.F18.pic1.m7.5.1.3.3.2">
+                            <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                            <xmtok font="bold" fontsize="90%" role="UNKNOWN" xml:id="S10.F18.pic1.m7.3">x</xmtok>
+                            <xmtok fontsize="90%" role="PUNCT">,</xmtok>
+                            <xmtok font="italic" fontsize="90%" role="UNKNOWN" xml:id="S10.F18.pic1.m7.4">y</xmtok>
+                            <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                          </xmwrap>
+                        </xmdual>
+                      </xmapp>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-154.97,85.79)"><g transform="translate(0,12.09) scale(1,-1)"><foreignobject width="123.67" height="9.03" overflow="visible"><math mode="inline" tex="p(M_{s}(\mathbf{X}_{s}))\!\!\approx\!\!p(M_{t}(\mathbf{X}_{t}))" text="p@(M _ s * X _ s) approximately-equals p@(M _ t * X _ t)" xml:id="S10.F18.pic1.m8">
+                  <xmath xml:id="S10.F18.pic1.m8.3a">
+                    <xmapp xml:id="S10.F18.pic1.m8.3a.1">
+                      <xmtok fontsize="90%" meaning="approximately-equals" name="approx" role="RELOP" rpadding="-3.0pt">≈</xmtok>
+                      <xmapp xml:id="S10.F18.pic1.m8.3a.1.2">
+                        <xmtok font="italic" fontsize="90%" role="UNKNOWN">p</xmtok>
+                        <xmdual xml:id="S10.F18.pic1.m8.3a.1.2.2">
+                          <xmref idref="S10.F18.pic1.m8.1" xml:id="S10.F18.pic1.m8.3a.1.2.2.1"></xmref>
+                          <xmwrap xml:id="S10.F18.pic1.m8.3a.1.2.2.2">
+                            <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                            <xmapp xml:id="S10.F18.pic1.m8.1">
+                              <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                              <xmapp xml:id="S10.F18.pic1.m8.1.3">
+                                <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                <xmtok font="italic" fontsize="90%" role="UNKNOWN">M</xmtok>
+                                <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                              </xmapp>
+                              <xmdual xml:id="S10.F18.pic1.m8.1.4">
+                                <xmref idref="S10.F18.pic1.m8.2" xml:id="S10.F18.pic1.m8.1.4.1"></xmref>
+                                <xmwrap xml:id="S10.F18.pic1.m8.1.4.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="S10.F18.pic1.m8.2">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="bold" fontsize="90%" role="UNKNOWN">X</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                            <xmtok fontsize="90%" role="CLOSE" rpadding="-3.0pt" stretchy="false">)</xmtok>
+                          </xmwrap>
+                        </xmdual>
+                      </xmapp>
+                      <xmapp xml:id="S10.F18.pic1.m8.3a.1.3">
+                        <xmtok font="italic" fontsize="90%" role="UNKNOWN">p</xmtok>
+                        <xmdual xml:id="S10.F18.pic1.m8.3a.1.3.2">
+                          <xmref idref="S10.F18.pic1.m8.3" xml:id="S10.F18.pic1.m8.3a.1.3.2.1"></xmref>
+                          <xmwrap xml:id="S10.F18.pic1.m8.3a.1.3.2.2">
+                            <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                            <xmapp xml:id="S10.F18.pic1.m8.3">
+                              <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                              <xmapp xml:id="S10.F18.pic1.m8.3.3">
+                                <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                <xmtok font="italic" fontsize="90%" role="UNKNOWN">M</xmtok>
+                                <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                              </xmapp>
+                              <xmdual xml:id="S10.F18.pic1.m8.3.4">
+                                <xmref idref="S10.F18.pic1.m8.4" xml:id="S10.F18.pic1.m8.3.4.1"></xmref>
+                                <xmwrap xml:id="S10.F18.pic1.m8.3.4.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="S10.F18.pic1.m8.4">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="bold" fontsize="90%" role="UNKNOWN">X</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                            <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                          </xmwrap>
+                        </xmdual>
+                      </xmapp>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-48.43,141.14)"><g transform="translate(0,9.96) scale(1,-1)"><foreignobject width="19.93" height="8.24" overflow="visible"><math mode="inline" tex="\mathcal{L}_{\rm cls}" text="L _ cls" xml:id="S10.F18.pic1.m9">
+                  <xmath xml:id="S10.F18.pic1.m9.1">
+                    <xmapp color="#FF00FF" xml:id="S10.F18.pic1.m9.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmtok font="caligraphic" fontsize="90%" role="UNKNOWN">L</xmtok>
+                      <xmtok fontsize="63%" role="UNKNOWN">cls</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-184.03,141.14)"><g transform="translate(0,12.09) scale(1,-1)"><foreignobject width="44.50" height="9.03" overflow="visible"><math mode="inline" tex="M_{s}(\mathbf{X}_{s})" text="M _ s * X _ s" xml:id="S10.F18.pic1.m10">
+                  <xmath xml:id="S10.F18.pic1.m10.2">
+                    <xmapp xml:id="S10.F18.pic1.m10.2.1">
+                      <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                      <xmapp xml:id="S10.F18.pic1.m10.2.1.2">
+                        <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                        <xmtok font="italic" fontsize="90%" role="UNKNOWN">M</xmtok>
+                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                      </xmapp>
+                      <xmdual xml:id="S10.F18.pic1.m10.2.1.3">
+                        <xmref idref="S10.F18.pic1.m10.1" xml:id="S10.F18.pic1.m10.2.1.3.1"></xmref>
+                        <xmwrap xml:id="S10.F18.pic1.m10.2.1.3.2">
+                          <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                          <xmapp xml:id="S10.F18.pic1.m10.1">
+                            <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtok font="bold" fontsize="90%" role="UNKNOWN">X</xmtok>
+                            <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                          </xmapp>
+                          <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                        </xmwrap>
+                      </xmdual>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-184.03,48.43)"><g transform="translate(0,12.09) scale(1,-1)"><foreignobject width="42.64" height="9.03" overflow="visible"><math mode="inline" tex="M_{t}(\mathbf{X}_{t})" text="M _ t * X _ t" xml:id="S10.F18.pic1.m11">
+                  <xmath xml:id="S10.F18.pic1.m11.2">
+                    <xmapp xml:id="S10.F18.pic1.m11.2.1">
+                      <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                      <xmapp xml:id="S10.F18.pic1.m11.2.1.2">
+                        <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                        <xmtok font="italic" fontsize="90%" role="UNKNOWN">M</xmtok>
+                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                      </xmapp>
+                      <xmdual xml:id="S10.F18.pic1.m11.2.1.3">
+                        <xmref idref="S10.F18.pic1.m11.1" xml:id="S10.F18.pic1.m11.2.1.3.1"></xmref>
+                        <xmwrap xml:id="S10.F18.pic1.m11.2.1.3.2">
+                          <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                          <xmapp xml:id="S10.F18.pic1.m11.1">
+                            <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtok font="bold" fontsize="90%" role="UNKNOWN">X</xmtok>
+                            <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                          </xmapp>
+                          <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                        </xmwrap>
+                      </xmdual>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-48.43,48.43)"><g transform="translate(0,11.29) scale(1,-1)"><foreignobject width="30.29" height="8.24" overflow="visible"><math mode="inline" tex="\mathcal{L}_{{\rm adv}_{D}}" text="L _ adv _ D" xml:id="S10.F18.pic1.m12">
+                  <xmath xml:id="S10.F18.pic1.m12.1">
+                    <xmapp color="#FF00FF" xml:id="S10.F18.pic1.m12.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmtok font="caligraphic" fontsize="90%" role="UNKNOWN">L</xmtok>
+                      <xmapp xml:id="S10.F18.pic1.m12.1.1.3">
+                        <xmtok role="SUBSCRIPTOP" scriptpos="post2"></xmtok>
+                        <xmtok fontsize="63%" role="UNKNOWN">adv</xmtok>
+                        <xmtok font="italic" fontsize="45%" role="UNKNOWN">D</xmtok>
+                      </xmapp>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-48.43,30.44)"><g transform="translate(0,11.29) scale(1,-1)"><foreignobject width="31.61" height="8.24" overflow="visible"><math mode="inline" tex="\mathcal{L}_{{\rm adv}_{M}}" text="L _ adv _ M" xml:id="S10.F18.pic1.m13">
+                  <xmath xml:id="S10.F18.pic1.m13.1">
+                    <xmapp color="#FF00FF" xml:id="S10.F18.pic1.m13.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmtok font="caligraphic" fontsize="90%" role="UNKNOWN">L</xmtok>
+                      <xmapp xml:id="S10.F18.pic1.m13.1.1.3">
+                        <xmtok role="SUBSCRIPTOP" scriptpos="post2"></xmtok>
+                        <xmtok fontsize="63%" role="UNKNOWN">adv</xmtok>
+                        <xmtok font="italic" fontsize="45%" role="UNKNOWN">M</xmtok>
+                      </xmapp>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-172.96,-13.84)"><g transform="scale(1,-1)"><text color="#FF00FF" font="bold" fontsize="90%" xml:id="S10.F18.pic1.1">Gradient descent</text></g></g><g transform="translate(-172.96,193.72)"><g transform="scale(1,-1)"><text color="#FF00FF" font="bold" fontsize="90%" xml:id="S10.F18.pic1.2">Gradient descent</text></g></g><g transform="translate(-283.66,2.77)"><g transform="scale(1,-1)"><text color="#FF0000" font="bold" fontsize="90%" xml:id="S10.F18.pic1.3">or </text></g><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="125.53" height="8.37" overflow="visible"><math mode="inline" tex="M_{s}\neq M_{t}" text="M _ s not-equals M _ t" xml:id="S10.F18.pic1.m14">
+                  <xmath xml:id="S10.F18.pic1.m14.1">
+                    <xmapp color="#FF0000" xml:id="S10.F18.pic1.m14.1.1">
+                      <xmtok fontsize="90%" meaning="not-equals" name="neq" role="RELOP">≠</xmtok>
+                      <xmapp xml:id="S10.F18.pic1.m14.1.1.2">
+                        <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                        <xmtok font="italic" fontsize="90%" role="UNKNOWN">M</xmtok>
+                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">s</xmtok>
+                      </xmapp>
+                      <xmapp xml:id="S10.F18.pic1.m14.1.1.3">
+                        <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                        <xmtok font="italic" fontsize="90%" role="UNKNOWN">M</xmtok>
+                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                      </xmapp>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="125.53" height="8.37" overflow="visible"><math mode="inline" tex="M_{s}=M_{t}" text="M _ s = M _ t" xml:id="S10.F18.pic1.m15">
+                    <xmath xml:id="S10.F18.pic1.m15.1">
+                      <xmapp xml:id="S10.F18.pic1.m15.1.1">
+                        <xmtok font="medium" meaning="equals" role="RELOP">=</xmtok>
+                        <xmapp xml:id="S10.F18.pic1.m15.1.1.2">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="medium italic" role="UNKNOWN">M</xmtok>
+                          <xmtok font="medium italic" fontsize="70%" role="UNKNOWN">s</xmtok>
+                        </xmapp>
+                        <xmapp xml:id="S10.F18.pic1.m15.1.1.3">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="medium italic" role="UNKNOWN">M</xmtok>
+                          <xmtok font="medium italic" fontsize="70%" role="UNKNOWN">t</xmtok>
+                        </xmapp>
+                      </xmapp>
+                    </xmath>
+                  </math></foreignobject></g></g></g></svg>
