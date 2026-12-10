@@ -66,6 +66,8 @@ contribution.^(\$\*\$)^(\$\*\$)footnotetext: Corresponding author.
 
 ## 1 Introduction
 
+![](arxiv-2509-23299v2--d2ffaab1fdb1.figures/figure-1.svg)
+
 Figure 1: Overview of the proposed MeanFlowSE architecture. The left
 side depicts the training pipeline, while the right side illustrates the
 one-step inference procedure.
