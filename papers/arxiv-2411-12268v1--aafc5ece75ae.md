@@ -117,6 +117,8 @@ mel-spectrogram. In the enhancement module, the SE model denoises the
 predicted noisy amplitude and phase spectra to clean ones. Finally, the
 clean speech waveform is reconstructed through iSTFT.
 
+![](arxiv-2411-12268v1--aafc5ece75ae.figures/figure-1.svg)
+
 Figure 1: Overall architecture of the proposed neural denoising vocoder.
 Here, ASP, PSP, and iSTFT stand for amplitude spectrum predictor, phase
 spectrum predictor, and inverse short-time Fourier transform,
