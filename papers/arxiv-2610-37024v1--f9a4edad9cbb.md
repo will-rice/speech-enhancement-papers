@@ -445,6 +445,8 @@ respectively, so the codec accounts for 91% of the latency and StreamSE
 for 9% (Fig. 2). The system thus meets the real-time frame budget on a
 single smartphone CPU core without server-side computation.
 
+![](arxiv-2610-37024v1--f9a4edad9cbb.figures/figure-2.svg)
+
 Figure 2: Per-frame runtime breakdown of the streaming pipeline on a
 Galaxy S22 (single big core, ONNX Runtime CPU backend, dynamic int8
 weights, $`k{=}8`$). Runtime is reported as the p95 per frame and shown
