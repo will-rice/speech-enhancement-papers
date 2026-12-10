@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="8.553051pt" height="15.62263pt" viewBox="0 0 8.553051 15.62263">
+<defs>
+<clipPath id="clip_0">
+<path transform="matrix(1,0,0,-1,-.141739,16.7565)" d="M.141739 1.13387H8.69479V16.7565H.141739Z" fill-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_1">
+<path transform="matrix(.24,0,0,.24,-.141739,-.28349877)" d="M0 0H39V68.99414H0Z" fill-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(.24,0,0,.24,-.141739,-.28349877)" d="M0 0H39V68.99414H0Z" fill-rule="evenodd"/>
+</clipPath>
+<path id="font_3_40" d="M.07910156 0V.7158203H.5966797V.63134768H.17382813V.41210938H.5698242V.32910157H.17382813V.084472659H.61328127V0H.07910156Z"/>
+</defs>
+<g clip-path="url(#clip_0)">
+<g clip-path="url(#clip_1)">
+<path transform="matrix(.75,0,0,.75,-.141739,-.28349877)" d="M0 0H12V22H0Z" fill="#ffffff"/>
+</g>
+<g clip-path="url(#clip_2)">
+<path transform="matrix(.7359375,0,0,.7359375,-540.59219,-165.42786)" d="M735.37 225.4H745.37V245.4H735.37Z" fill="#ffffff"/>
+<path transform="matrix(.7359375,0,0,.7359375,-540.59219,-165.42786)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#000000" d="M735.37 225.4H745.37V245.4H735.37Z"/>
+<use data-text="E" xlink:href="#font_3_40" transform="matrix(10.303124,0,0,-10.303124,.19543457,10.829163)"/>
+</g>
+</g>
+</svg>
