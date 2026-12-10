@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100.00" height="100.00" overflow="visible"><g transform="translate(0,100.00) scale(1,-1)"><g transform="translate(-307.18,146.67)"><g transform="translate(0,5.31) scale(1,-1)"><foreignobject width="7.44" height="5.31" overflow="visible"><math mode="inline" tex="\mathbf{x}" text="x" xml:id="S10.F23.pic1.m1">
+                  <xmath xml:id="S10.F23.pic1.m1.1">
+                    <xmtok color="#FFFFFF" font="bold" fontsize="90%" role="UNKNOWN">x</xmtok>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-168.81,184.03)"><g transform="translate(0,9.70) scale(1,-1)"><foreignobject width="13.68" height="8.37" overflow="visible"><math mode="inline" tex="\mathbf{h}_{1}" text="h _ 1" xml:id="S10.F23.pic1.m2">
+                  <xmath xml:id="S10.F23.pic1.m2.1">
+                    <xmapp xml:id="S10.F23.pic1.m2.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmtok font="bold" fontsize="90%" role="UNKNOWN">h</xmtok>
+                      <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-168.81,110.7)"><g transform="translate(0,9.70) scale(1,-1)"><foreignobject width="13.68" height="8.37" overflow="visible"><math mode="inline" tex="\mathbf{h}_{2}" text="h _ 2" xml:id="S10.F23.pic1.m3">
+                  <xmath xml:id="S10.F23.pic1.m3.1">
+                    <xmapp xml:id="S10.F23.pic1.m3.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmtok font="bold" fontsize="90%" role="UNKNOWN">h</xmtok>
+                      <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-141.14,121.77)"><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="13.68" height="9.70" overflow="visible"><math mode="inline" tex="\mathbf{h}_{1}^{\prime}" text="(h _ 1) ^ prime" xml:id="S10.F23.pic1.m4">
+                  <xmath xml:id="S10.F23.pic1.m4.1">
+                    <xmapp xml:id="S10.F23.pic1.m4.1.1">
+                      <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmapp xml:id="S10.F23.pic1.m4.1.1.2">
+                        <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                        <xmtok font="bold" fontsize="90%" role="UNKNOWN">h</xmtok>
+                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                      </xmapp>
+                      <xmtok fontsize="63%" name="prime" role="SUPOP">′</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-19.37,110.7)"><g transform="translate(0,9.56) scale(1,-1)"><foreignobject width="7.44" height="9.56" overflow="visible"><math mode="inline" tex="\hat{\mathbf{x}}" text="hat@(x)" xml:id="S10.F23.pic1.m5">
+                  <xmath xml:id="S10.F23.pic1.m5.1">
+                    <xmapp xml:id="S10.F23.pic1.m5.1.1">
+                      <xmtok name="hat" role="OVERACCENT" stretchy="false">^</xmtok>
+                      <xmtok font="bold" fontsize="90%" role="UNKNOWN">x</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-19.37,184.03)"><g transform="translate(0,9.56) scale(1,-1)"><foreignobject width="7.44" height="9.56" overflow="visible"><math mode="inline" tex="\hat{\mathbf{y}}" text="hat@(y)" xml:id="S10.F23.pic1.m6">
+                  <xmath xml:id="S10.F23.pic1.m6.1">
+                    <xmapp xml:id="S10.F23.pic1.m6.1.1">
+                      <xmtok name="hat" role="OVERACCENT" stretchy="false">^</xmtok>
+                      <xmtok font="bold" fontsize="90%" role="UNKNOWN">y</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-19.37,59.5)"><g transform="translate(0,10.89) scale(1,-1)"><foreignobject width="13.15" height="9.56" overflow="visible"><math mode="inline" tex="\hat{\mathbf{h}}_{1}" text="(hat@(h)) _ 1" xml:id="S10.F23.pic1.m7">
+                  <xmath xml:id="S10.F23.pic1.m7.1">
+                    <xmapp xml:id="S10.F23.pic1.m7.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmapp xml:id="S10.F23.pic1.m7.1.1.2">
+                        <xmtok name="hat" role="OVERACCENT" stretchy="false">^</xmtok>
+                        <xmtok font="bold" fontsize="90%" role="UNKNOWN">h</xmtok>
+                      </xmapp>
+                      <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g><g transform="translate(-19.37,17.99)"><g transform="translate(0,10.89) scale(1,-1)"><foreignobject width="13.15" height="9.56" overflow="visible"><math mode="inline" tex="\hat{\mathbf{h}}_{2}" text="(hat@(h)) _ 2" xml:id="S10.F23.pic1.m8">
+                  <xmath xml:id="S10.F23.pic1.m8.1">
+                    <xmapp xml:id="S10.F23.pic1.m8.1.1">
+                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                      <xmapp xml:id="S10.F23.pic1.m8.1.1.2">
+                        <xmtok name="hat" role="OVERACCENT" stretchy="false">^</xmtok>
+                        <xmtok font="bold" fontsize="90%" role="UNKNOWN">h</xmtok>
+                      </xmapp>
+                      <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                    </xmapp>
+                  </xmath>
+                </math></foreignobject></g></g></g></svg>

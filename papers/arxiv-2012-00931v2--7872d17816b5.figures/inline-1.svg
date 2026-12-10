@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100.00" height="100.00" overflow="visible"><g transform="translate(0,100.00) scale(1,-1)"><g transform="translate(-440.02,-6.92)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S3.F3.pic1.m1">
+              <xmath xml:id="S3.F3.pic1.m1.1">
+                <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-463.54,-20.76)"><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="79.70" height="10.76" overflow="visible"><math mode="inline" tex="\{\omega_{c},\bm{\mu}_{c},\bm{\Sigma}_{c}\}_{c=1}^{C}" text="((set@(omega _ c, mu _ c, Sigma _ c)) _ (c = 1)) ^ C" xml:id="S3.F3.pic1.m2">
+              <xmath xml:id="S3.F3.pic1.m2.4">
+                <xmapp xml:id="S3.F3.pic1.m2.4.1">
+                  <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                  <xmapp xml:id="S3.F3.pic1.m2.4.1.2">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmdual xml:id="S3.F3.pic1.m2.4.1.2.2">
+                      <xmapp xml:id="S3.F3.pic1.m2.4.1.2.2.1">
+                        <xmtok meaning="set"></xmtok>
+                        <xmref idref="S3.F3.pic1.m2.1" xml:id="S3.F3.pic1.m2.4.1.2.2.1.2"></xmref>
+                        <xmref idref="S3.F3.pic1.m2.2" xml:id="S3.F3.pic1.m2.4.1.2.2.1.3"></xmref>
+                        <xmref idref="S3.F3.pic1.m2.3" xml:id="S3.F3.pic1.m2.4.1.2.2.1.4"></xmref>
+                      </xmapp>
+                      <xmwrap xml:id="S3.F3.pic1.m2.4.1.2.2.2">
+                        <xmtok role="OPEN" stretchy="false">{</xmtok>
+                        <xmapp xml:id="S3.F3.pic1.m2.1">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="italic" fontsize="90%" name="omega" role="UNKNOWN">ω</xmtok>
+                          <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                        </xmapp>
+                        <xmtok fontsize="90%" role="PUNCT">,</xmtok>
+                        <xmapp xml:id="S3.F3.pic1.m2.2">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="bold italic" fontsize="90%" name="mu" role="UNKNOWN">μ</xmtok>
+                          <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                        </xmapp>
+                        <xmtok fontsize="90%" role="PUNCT">,</xmtok>
+                        <xmapp xml:id="S3.F3.pic1.m2.3">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="bold" fontsize="90%" name="Sigma" role="UNKNOWN">Σ</xmtok>
+                          <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                        </xmapp>
+                        <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                      </xmwrap>
+                    </xmdual>
+                    <xmapp xml:id="S3.F3.pic1.m2.4.1.2.3">
+                      <xmtok fontsize="63%" meaning="equals" role="RELOP">=</xmtok>
+                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                      <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                    </xmapp>
+                  </xmapp>
+                  <xmtok font="italic" fontsize="63%" role="UNKNOWN">C</xmtok>
+                </xmapp>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-117.61,-6.92)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S3.F3.pic1.m3">
+              <xmath xml:id="S3.F3.pic1.m3.1">
+                <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-121.77,-20.76)"><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="46.76" height="10.76" overflow="visible"><math mode="inline" tex="\{\mathbf{T}_{c}\}_{c=1}^{C}" text="((set@(T _ c)) _ (c = 1)) ^ C" xml:id="S3.F3.pic1.m4">
+              <xmath xml:id="S3.F3.pic1.m4.2">
+                <xmapp xml:id="S3.F3.pic1.m4.2.1">
+                  <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                  <xmapp xml:id="S3.F3.pic1.m4.2.1.2">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmdual xml:id="S3.F3.pic1.m4.2.1.2.2">
+                      <xmapp xml:id="S3.F3.pic1.m4.2.1.2.2.1">
+                        <xmtok meaning="set"></xmtok>
+                        <xmref idref="S3.F3.pic1.m4.1" xml:id="S3.F3.pic1.m4.2.1.2.2.1.2"></xmref>
+                      </xmapp>
+                      <xmwrap xml:id="S3.F3.pic1.m4.2.1.2.2.2">
+                        <xmtok role="OPEN" stretchy="false">{</xmtok>
+                        <xmapp xml:id="S3.F3.pic1.m4.1">
+                          <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmtok font="bold" fontsize="90%" role="UNKNOWN">T</xmtok>
+                          <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                        </xmapp>
+                        <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                      </xmwrap>
+                    </xmdual>
+                    <xmapp xml:id="S3.F3.pic1.m4.2.1.2.3">
+                      <xmtok fontsize="63%" meaning="equals" role="RELOP">=</xmtok>
+                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                      <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                    </xmapp>
+                  </xmapp>
+                  <xmtok font="italic" fontsize="63%" role="UNKNOWN">C</xmtok>
+                </xmapp>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-516.12,-5.53)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S3.F3.pic1.m5">
+              <xmath xml:id="S3.F3.pic1.m5.1">
+                <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-525.81,-20.76)"><g transform="translate(0,14.61) scale(1,-1)"><foreignobject width="50.74" height="11.29" overflow="visible"><math mode="inline" tex="\{\mathbf{y}_{t}^{(i)}\}_{t=1}^{T}" text="((set@((y _ t) ^ i)) _ (t = 1)) ^ T" xml:id="S3.F3.pic1.m6">
+              <xmath xml:id="S3.F3.pic1.m6.3">
+                <xmapp xml:id="S3.F3.pic1.m6.3.1">
+                  <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                  <xmapp xml:id="S3.F3.pic1.m6.3.1.2">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmdual xml:id="S3.F3.pic1.m6.3.1.2.2">
+                      <xmapp xml:id="S3.F3.pic1.m6.3.1.2.2.1">
+                        <xmtok meaning="set"></xmtok>
+                        <xmref idref="S3.F3.pic1.m6.1" xml:id="S3.F3.pic1.m6.3.1.2.2.1.2"></xmref>
+                      </xmapp>
+                      <xmwrap xml:id="S3.F3.pic1.m6.3.1.2.2.2">
+                        <xmtok role="OPEN" stretchy="false">{</xmtok>
+                        <xmapp xml:id="S3.F3.pic1.m6.1">
+                          <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmapp xml:id="S3.F3.pic1.m6.1.2">
+                            <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtok font="bold" fontsize="90%" role="UNKNOWN">y</xmtok>
+                            <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                          </xmapp>
+                          <xmdual xml:id="S3.F3.pic1.m6.1.3">
+                            <xmref idref="S3.F3.pic1.m6.2" xml:id="S3.F3.pic1.m6.1.3.1"></xmref>
+                            <xmwrap xml:id="S3.F3.pic1.m6.1.3.2">
+                              <xmtok fontsize="63%" role="OPEN" stretchy="false">(</xmtok>
+                              <xmtok font="italic" fontsize="63%" role="UNKNOWN" xml:id="S3.F3.pic1.m6.2">i</xmtok>
+                              <xmtok fontsize="63%" role="CLOSE" stretchy="false">)</xmtok>
+                            </xmwrap>
+                          </xmdual>
+                        </xmapp>
+                        <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                      </xmwrap>
+                    </xmdual>
+                    <xmapp xml:id="S3.F3.pic1.m6.3.1.2.3">
+                      <xmtok fontsize="63%" meaning="equals" role="RELOP">=</xmtok>
+                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">t</xmtok>
+                      <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                    </xmapp>
+                  </xmapp>
+                  <xmtok font="italic" fontsize="63%" role="UNKNOWN">T</xmtok>
+                </xmapp>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-31.83,-5.53)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S3.F3.pic1.m7">
+              <xmath xml:id="S3.F3.pic1.m7.1">
+                <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-34.59,-20.76)"><g transform="translate(0,11.29) scale(1,-1)"><foreignobject width="19.13" height="11.29" overflow="visible"><math mode="inline" tex="\bm{\upsilon}^{(i)}" text="upsilon ^ i" xml:id="S3.F3.pic1.m8">
+              <xmath xml:id="S3.F3.pic1.m8.2">
+                <xmapp xml:id="S3.F3.pic1.m8.2.1">
+                  <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                  <xmtok font="bold italic" fontsize="90%" name="upsilon" role="UNKNOWN">υ</xmtok>
+                  <xmdual xml:id="S3.F3.pic1.m8.2.1.3">
+                    <xmref idref="S3.F3.pic1.m8.1" xml:id="S3.F3.pic1.m8.2.1.3.1"></xmref>
+                    <xmwrap xml:id="S3.F3.pic1.m8.2.1.3.2">
+                      <xmtok fontsize="63%" role="OPEN" stretchy="false">(</xmtok>
+                      <xmtok font="italic" fontsize="63%" role="UNKNOWN" xml:id="S3.F3.pic1.m8.1">i</xmtok>
+                      <xmtok fontsize="63%" role="CLOSE" stretchy="false">)</xmtok>
+                    </xmwrap>
+                  </xmdual>
+                </xmapp>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-196.49,-5.53)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S3.F3.pic1.m9">
+              <xmath xml:id="S3.F3.pic1.m9.1">
+                <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+              </xmath>
+            </math></foreignobject></g></g><g transform="translate(-225.54,-20.76)"><g transform="translate(0,14.61) scale(1,-1)"><foreignobject width="98.56" height="11.29" overflow="visible"><math mode="inline" tex="\{N_{c}^{(i)},\mathbf{f}_{c}^{(i)},\mathbf{\widetilde{f}}_{c}^{(i)}\}_{c=1}^{C}" text="((set@((N _ c) ^ i, (f _ c) ^ i, ((widetilde@(f)) _ c) ^ i)) _ (c = 1)) ^ C" xml:id="S3.F3.pic1.m10">
+              <xmath xml:id="S3.F3.pic1.m10.7">
+                <xmapp xml:id="S3.F3.pic1.m10.7.1">
+                  <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                  <xmapp xml:id="S3.F3.pic1.m10.7.1.2">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmdual xml:id="S3.F3.pic1.m10.7.1.2.2">
+                      <xmapp xml:id="S3.F3.pic1.m10.7.1.2.2.1">
+                        <xmtok meaning="set"></xmtok>
+                        <xmref idref="S3.F3.pic1.m10.1" xml:id="S3.F3.pic1.m10.7.1.2.2.1.2"></xmref>
+                        <xmref idref="S3.F3.pic1.m10.3" xml:id="S3.F3.pic1.m10.7.1.2.2.1.3"></xmref>
+                        <xmref idref="S3.F3.pic1.m10.5" xml:id="S3.F3.pic1.m10.7.1.2.2.1.4"></xmref>
+                      </xmapp>
+                      <xmwrap xml:id="S3.F3.pic1.m10.7.1.2.2.2">
+                        <xmtok role="OPEN" stretchy="false">{</xmtok>
+                        <xmapp xml:id="S3.F3.pic1.m10.1">
+                          <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmapp xml:id="S3.F3.pic1.m10.1.2">
+                            <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtok font="italic" fontsize="90%" role="UNKNOWN">N</xmtok>
+                            <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                          </xmapp>
+                          <xmdual xml:id="S3.F3.pic1.m10.1.3">
+                            <xmref idref="S3.F3.pic1.m10.2" xml:id="S3.F3.pic1.m10.1.3.1"></xmref>
+                            <xmwrap xml:id="S3.F3.pic1.m10.1.3.2">
+                              <xmtok fontsize="63%" role="OPEN" stretchy="false">(</xmtok>
+                              <xmtok font="italic" fontsize="63%" role="UNKNOWN" xml:id="S3.F3.pic1.m10.2">i</xmtok>
+                              <xmtok fontsize="63%" role="CLOSE" stretchy="false">)</xmtok>
+                            </xmwrap>
+                          </xmdual>
+                        </xmapp>
+                        <xmtok fontsize="90%" role="PUNCT">,</xmtok>
+                        <xmapp xml:id="S3.F3.pic1.m10.3">
+                          <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmapp xml:id="S3.F3.pic1.m10.3.2">
+                            <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtok font="bold" fontsize="90%" role="UNKNOWN">f</xmtok>
+                            <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                          </xmapp>
+                          <xmdual xml:id="S3.F3.pic1.m10.3.3">
+                            <xmref idref="S3.F3.pic1.m10.4" xml:id="S3.F3.pic1.m10.3.3.1"></xmref>
+                            <xmwrap xml:id="S3.F3.pic1.m10.3.3.2">
+                              <xmtok fontsize="63%" role="OPEN" stretchy="false">(</xmtok>
+                              <xmtok font="italic" fontsize="63%" role="UNKNOWN" xml:id="S3.F3.pic1.m10.4">i</xmtok>
+                              <xmtok fontsize="63%" role="CLOSE" stretchy="false">)</xmtok>
+                            </xmwrap>
+                          </xmdual>
+                        </xmapp>
+                        <xmtok fontsize="90%" role="PUNCT">,</xmtok>
+                        <xmapp xml:id="S3.F3.pic1.m10.5">
+                          <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                          <xmapp xml:id="S3.F3.pic1.m10.5.2">
+                            <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="S3.F3.pic1.m10.5.2.2">
+                              <xmtok name="widetilde" role="OVERACCENT">~</xmtok>
+                              <xmtok font="bold" fontsize="90%" role="UNKNOWN">f</xmtok>
+                            </xmapp>
+                            <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                          </xmapp>
+                          <xmdual xml:id="S3.F3.pic1.m10.5.3">
+                            <xmref idref="S3.F3.pic1.m10.6" xml:id="S3.F3.pic1.m10.5.3.1"></xmref>
+                            <xmwrap xml:id="S3.F3.pic1.m10.5.3.2">
+                              <xmtok fontsize="63%" role="OPEN" stretchy="false">(</xmtok>
+                              <xmtok font="italic" fontsize="63%" role="UNKNOWN" xml:id="S3.F3.pic1.m10.6">i</xmtok>
+                              <xmtok fontsize="63%" role="CLOSE" stretchy="false">)</xmtok>
+                            </xmwrap>
+                          </xmdual>
+                        </xmapp>
+                        <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                      </xmwrap>
+                    </xmdual>
+                    <xmapp xml:id="S3.F3.pic1.m10.7.1.2.3">
+                      <xmtok fontsize="63%" meaning="equals" role="RELOP">=</xmtok>
+                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">c</xmtok>
+                      <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                    </xmapp>
+                  </xmapp>
+                  <xmtok font="italic" fontsize="63%" role="UNKNOWN">C</xmtok>
+                </xmapp>
+              </xmath>
+            </math></foreignobject></g></g></g></svg>

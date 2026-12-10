@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="100.00" height="100.00" overflow="visible"><g transform="translate(0,100.00) scale(1,-1)"><g transform="translate(-235.23,71.95)"><g transform="scale(1,-1)"><text font="bold" fontsize="70%" xml:id="S4.F8.pic1.1.1.1">d-vector <cite class="ltx_citemacro_cite">[<bibref bibrefs="variani2014deep" separator="," show="Number" yyseparator=","></bibref>]</cite></text></g></g><g transform="translate(-233.85,58.12)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S4.F8.pic1.m1">
+                <xmath xml:id="S4.F8.pic1.m1.1">
+                  <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+                </xmath>
+              </math></foreignobject></g></g><g transform="translate(-246.3,83.02)"><g transform="scale(1,-1)"><text font="bold" fontsize="70%" xml:id="S4.F8.pic1.2.1.1">DNN-UBM/i-vector <cite class="ltx_citemacro_cite">[<bibref bibrefs="lei2014novel" separator="," show="Number" yyseparator=","></bibref>]</cite></text></g></g><g transform="translate(-244.91,73.34)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S4.F8.pic1.m2">
+                <xmath xml:id="S4.F8.pic1.m2.1">
+                  <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+                </xmath>
+              </math></foreignobject></g></g><g transform="translate(-110.7,145.29)"><g transform="scale(1,-1)"><text font="bold" fontsize="70%" xml:id="S4.F8.pic1.3">x-vector <cite class="ltx_citemacro_cite">[<bibref bibrefs="snyder2018x" separator="," show="Number" yyseparator=","></bibref>]</cite> </text></g></g><g transform="translate(-157.74,89.94)"><g transform="scale(1,-1)"><text font="bold" fontsize="70%" xml:id="S4.F8.pic1.4">Embedding <cite class="ltx_citemacro_cite">[<bibref bibrefs="snyder2017deep" separator="," show="Number" yyseparator=","></bibref>]</cite></text></g></g><g transform="translate(-125.92,74.72)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S4.F8.pic1.m3">
+                <xmath xml:id="S4.F8.pic1.m3.1">
+                  <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+                </xmath>
+              </math></foreignobject></g></g><g transform="translate(-89.94,131.45)"><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="6.11" height="8.37" overflow="visible"><math mode="inline" tex="\uparrow" text="uparrow" xml:id="S4.F8.pic1.m4">
+                <xmath xml:id="S4.F8.pic1.m4.1">
+                  <xmtok fontsize="90%" name="uparrow" role="ARROW">↑</xmtok>
+                </xmath>
+              </math></foreignobject></g></g></g></svg>
