@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a08d8c-e1fe-736a-b232-c6a6ae947202
 
 # Papers
 
-The 30 most recent of 1853 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1855 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                          | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-10T18:35:09+00:00 | arxiv:2612.17263v1 | [Learning Acoustic Scene Decomposition](https://arxiv.org/abs/2612.17263v1)                                                                                                    | arxiv  |
+| 2026-12-10T09:44:12+00:00 | arxiv:2612.16446v1 | [MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration](papers/arxiv-2612-16446v1--9f810a967098.md)                                                 | arxiv  |
 | 2026-12-09T07:38:43+00:00 | arxiv:2612.14498v1 | [A Wavelet-Domain Multichannel Noise Suppression Framework for Distributed Acoustic Sensing](papers/arxiv-2612-14498v1--308475af3120.md)                                       | arxiv  |
 | 2026-12-09T05:48:34+00:00 | arxiv:2612.14389v1 | [Xing-Audio Technical Report](papers/arxiv-2612-14389v1--e130464776be.md)                                                                                                      | arxiv  |
 | 2026-12-05T20:58:06+00:00 | arxiv:2612.09175v1 | [Mocktail2Vec: Speech Pretraining Without Isolated Sources](papers/arxiv-2612-09175v1--7999dc33a888.md)                                                                        | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 1853 papers. Every paper is listed in [papers.csv](papers.
 | 2026-10-23T16:42:00+00:00 | arxiv:2610.32870v1 | [Noisy Target Training Meets Drifting for Weakly-Supervised Speech Enhancement](papers/arxiv-2610-32870v1--8ed1d2421b81.md)                                                    | arxiv  |
 | 2026-10-23T05:54:40+00:00 | arxiv:2610.32202v1 | [ICASSP 2026 Radar Acoustic Speech Enhancement (RASE) Challenge](papers/arxiv-2610-32202v1--36ccd4bb8de1.md)                                                                   | arxiv  |
 | 2026-10-22T07:52:03+00:00 | arxiv:2610.30869v1 | [When Do Self-Supervised Representations Help Speech Restoration?](papers/arxiv-2610-30869v1--3b292f95f3b2.md)                                                                 | arxiv  |
-| 2026-10-22T06:45:48+00:00 | arxiv:2610.30818v1 | [HC-AINet: An Auditory-Inspired Network with Harmonic Compensation for Low-Complexity Speech Enhancement](papers/arxiv-2610-30818v1--d331cb6c885a.md)                          | arxiv  |
-| 2026-10-21T03:55:18+00:00 | arxiv:2610.29164v1 | [XingChen-UniFE: A Unified Generative Speech Front-End via Complementary Acoustic-Semantic Modeling](papers/arxiv-2610-29164v1--2075f5f90ac9.md)                               | arxiv  |
 
 <!-- papers-index:end -->
 
