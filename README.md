@@ -13,7 +13,7 @@ The 30 most recent of 1855 papers. Every paper is listed in [papers.csv](papers.
 
 | Published                 | Identifier         | Title                                                                                                                                                                          | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
-| 2026-12-10T18:35:09+00:00 | arxiv:2612.17263v1 | [Learning Acoustic Scene Decomposition](https://arxiv.org/abs/2612.17263v1)                                                                                                    | arxiv  |
+| 2026-12-10T18:35:09+00:00 | arxiv:2612.17263v1 | [Learning Acoustic Scene Decomposition](papers/arxiv-2612-17263v1--7e3a016e285f.md)                                                                                            | arxiv  |
 | 2026-12-10T09:44:12+00:00 | arxiv:2612.16446v1 | [MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration](papers/arxiv-2612-16446v1--9f810a967098.md)                                                 | arxiv  |
 | 2026-12-09T07:38:43+00:00 | arxiv:2612.14498v1 | [A Wavelet-Domain Multichannel Noise Suppression Framework for Distributed Acoustic Sensing](papers/arxiv-2612-14498v1--308475af3120.md)                                       | arxiv  |
 | 2026-12-09T05:48:34+00:00 | arxiv:2612.14389v1 | [Xing-Audio Technical Report](papers/arxiv-2612-14389v1--e130464776be.md)                                                                                                      | arxiv  |
