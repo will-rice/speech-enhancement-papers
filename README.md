@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a08d8c-e1fe-736a-b232-c6a6ae947202
 
 # Papers
 
-The 30 most recent of 1859 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1861 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                          | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-22T17:39:21+00:00 | arxiv:2612.37562v1 | [AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration](papers/arxiv-2612-37562v1--5a94a4dd6477.md)                                         | arxiv  |
+| 2026-12-22T16:45:49+00:00 | arxiv:2612.37452v1 | [Leveraging Anonymized Domain Specific Data To Improve Denoising in Spontaneous Speech](papers/arxiv-2612-37452v1--32b16b2382c0.md)                                            | arxiv  |
 | 2026-12-21T06:42:09+00:00 | arxiv:2612.34137v1 | [FocusMe: Bone-Conduction-Guided Speech Enhancement in Challenging Acoustic Scenarios](papers/arxiv-2612-34137v1--54cb27b04063.md)                                             | arxiv  |
 | 2026-12-18T12:45:07+00:00 | arxiv:2612.30650v1 | [Latency Controllable Speech Enhancement](papers/arxiv-2612-30650v1--498b2d63e11d.md)                                                                                          | arxiv  |
 | 2026-12-13T06:53:31+00:00 | arxiv:2612.20486v1 | [RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement](papers/arxiv-2612-20486v1--df0e0f6ebaba.md)                                                    | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 1859 papers. Every paper is listed in [papers.csv](papers.
 | 2026-10-31T15:07:41+00:00 | arxiv:2611.01023v1 | [Continual Residual Memory for Gradient-Free Test-Time Adaptation in Speech Enhancement](papers/arxiv-2611-01023v1--ef3c3c68a54e.md)                                           | arxiv  |
 | 2026-10-28T10:40:26+00:00 | arxiv:2610.38619v1 | [MiDiff: MIDI-Conditioned Diffusion Models for Drum Audio Enhancement](papers/arxiv-2610-38619v1--74b89f0c39ca.md)                                                             | arxiv  |
 | 2026-10-27T11:01:17+00:00 | arxiv:2610.37024v1 | [StreamSE: Neural Audio Codec-based Streaming Speech Enhancement for On-device Inference](papers/arxiv-2610-37024v1--f9a4edad9cbb.md)                                          | arxiv  |
-| 2026-10-27T09:27:02+00:00 | arxiv:2610.36892v1 | [Perceptual Differences and Preferences in Speech Enhancement](papers/arxiv-2610-36892v1--518731d8037b.md)                                                                     | arxiv  |
-| 2026-10-26T10:12:31+00:00 | arxiv:2610.35144v1 | [Realizing Low-Precision Storage and Sparse Execution in a Folded FPGA Speech Enhancer](papers/arxiv-2610-35144v1--53aded431b09.md)                                            | arxiv  |
 
 <!-- papers-index:end -->
 
