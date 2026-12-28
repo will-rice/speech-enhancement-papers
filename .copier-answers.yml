@@ -1,6 +1,7 @@
-_commit: v0.13.7
+_commit: v0.14.0
 _src_path: https://github.com/will-rice/papers-template.git
 alphaxiv_folder_id: 01a08d8c-e1fe-736a-b232-c6a6ae947202
+extra_dependencies: []
 project_name: Speech Enhancement Papers
 project_slug: speech-enhancement-papers
 template_version: 0.1.0
