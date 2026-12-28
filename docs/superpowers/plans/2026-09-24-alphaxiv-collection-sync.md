@@ -24,10 +24,12 @@
 ### Task 1: Implement the idempotent sync script
 
 **Files:**
+
 - Create: `src/papers_pipeline/alphaxiv_sync.py`
 - Create: `tests/test_sync_alphaxiv.py`
 
 **Interfaces:**
+
 - Consumes: CSV columns `source` and `arxiv_id`; normalized JSON from `alphaxiv folders show <collection> --json`
 - Produces: `read_arxiv_ids(path: Path) -> list[str]`, `canonical_arxiv_id(value: str) -> str`, `sync_collection(inventory: Path, collection: str, runner: Runner = subprocess.run) -> SyncResult`, and CLI exit status
 
@@ -108,9 +110,7 @@ The folder fixture must contain:
 
 ```json
 {
-  "papers": [
-    {"preferred_id": "2608.26403v2"}
-  ]
+  "papers": [{ "preferred_id": "2608.26403v2" }]
 }
 ```
 
@@ -159,11 +159,13 @@ Expected: all sync tests pass without network access.
 ### Task 2: Add the GitHub Action
 
 **Files:**
+
 - Create: `.github/workflows/alphaxiv.yml`
 - Modify: `tests/test_workflows.py`
 - Modify: `README.md`
 
 **Interfaces:**
+
 - Consumes: `ALPHAXIV_API_KEY`, `ALPHAXIV_COLLECTION`, `papers.csv`, and `papers_pipeline.alphaxiv_sync`
 - Produces: serialized additive collection updates after nightly completion or manual dispatch
 
@@ -286,9 +288,11 @@ git commit -m "feat: sync papers to alphaxiv collection" \
 ### Task 3: Validate and publish
 
 **Files:**
+
 - Modify: `docs/superpowers/plans/2026-09-24-alphaxiv-collection-sync.md`
 
 **Interfaces:**
+
 - Consumes: completed sync script, workflow, tests, and documentation
 - Produces: validation evidence and an unmerged pull request
 

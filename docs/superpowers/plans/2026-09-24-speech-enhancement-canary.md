@@ -22,11 +22,13 @@
 ### Task 1: Render the released template
 
 **Files:**
+
 - Create: `.copier-answers.yml`
 - Create: generated repository files from `template/`
 - Preserve: `README.md` repository identity while replacing it with generated documentation
 
 **Interfaces:**
+
 - Consumes: Copier source `https://github.com/will-rice/papers-template.git`, release `v0.1.0`
 - Produces: a generated Python package, workflows, tests, lockfile, and Copier provenance
 
@@ -82,6 +84,7 @@ Expected: exit code 0 with no output.
 ### Task 2: Configure the bounded canary
 
 **Files:**
+
 - Modify: `papers.yml`
 - Modify: `.github/workflows/nightly.yml`
 - Modify: `tests/test_workflows.py`
@@ -89,6 +92,7 @@ Expected: exit code 0 with no output.
 - Delete: `topic_plugin.py`
 
 **Interfaces:**
+
 - Consumes: generated `PipelineConfig`, arXiv adapter `filters.search_query`, and workflow loader tests
 - Produces: declarative topic policy, bounded conversion behavior, and a manual-only nightly workflow
 
@@ -196,9 +200,11 @@ canary-specific configuration.
 ### Task 3: Validate the complete repository
 
 **Files:**
+
 - Modify only if validation identifies a generation or configuration defect
 
 **Interfaces:**
+
 - Consumes: locked dependency graph, generated CLI, offline fixtures, hooks, and workflows
 - Produces: exact validation evidence suitable for the pull request and parent report
 
@@ -275,9 +281,11 @@ Expected: both commands exit 0 with no assertion failures.
 ### Task 4: Publish without running automation
 
 **Files:**
+
 - Modify: `docs/superpowers/plans/2026-09-24-speech-enhancement-canary.md`
 
 **Interfaces:**
+
 - Consumes: validated commits on the feature branch
 - Produces: a pushed branch, an open pull request to `main`, and a parent-session report
 
@@ -331,6 +339,7 @@ blockers to project session `8cd59274-557d-49a8-9304-120c87989540`.
 ### Task 5: Apply the v0.1.1 conversion-timeout update
 
 **Files:**
+
 - Modify: `.github/workflows/nightly.yml`
 - Modify: `.copier-answers.yml`
 - Modify: `papers.yml`
@@ -341,6 +350,7 @@ blockers to project session `8cd59274-557d-49a8-9304-120c87989540`.
 - Preserve: `papers/`, `papers.csv`, `.papers-state.yml`, and caches
 
 **Interfaces:**
+
 - Consumes: template release `v0.1.1` and the first manual run result
 - Produces: configurable conversion timeout, one-paper retry limit, restored
   template-owned schedule, and an auditable update record
