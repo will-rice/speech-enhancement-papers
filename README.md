@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/01a08d8c-e1fe-736a-b232-c6a6ae947202
 
 # Papers
 
-The 30 most recent of 1862 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1865 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                          | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-28T15:02:41+00:00 | arxiv:2612.44976v1 | [REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers](papers/arxiv-2612-44976v1--ea7bde90a533.md)                                        | arxiv  |
+| 2026-12-28T03:26:12+00:00 | arxiv:2612.44178v1 | [Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation](papers/arxiv-2612-44178v1--a4686202e84e.md)                                      | arxiv  |
+| 2026-12-28T02:09:59+00:00 | arxiv:2612.44109v1 | [ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds](papers/arxiv-2612-44109v1--642ef648670e.md)                                                       | arxiv  |
 | 2026-12-25T00:00:25+00:00 | arxiv:2612.41603v1 | [CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](papers/arxiv-2612-41603v1--f3fdd833aa89.md)      | arxiv  |
 | 2026-12-22T17:39:21+00:00 | arxiv:2612.37562v1 | [AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration](papers/arxiv-2612-37562v1--5a94a4dd6477.md)                                         | arxiv  |
 | 2026-12-22T16:45:49+00:00 | arxiv:2612.37452v1 | [Leveraging Anonymized Domain Specific Data To Improve Denoising in Spontaneous Speech](papers/arxiv-2612-37452v1--32b16b2382c0.md)                                            | arxiv  |
@@ -40,9 +43,6 @@ The 30 most recent of 1862 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-08T04:38:22+00:00 | arxiv:2611.11130v1 | [Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching](papers/arxiv-2611-11130v1--620834954577.md)                                      | arxiv  |
 | 2026-11-07T08:05:00+00:00 | arxiv:2611.10561v1 | [BAmbiDrop: Array-Agnostic Speech Enhancement with Zero-Shot binaural Reproduction using Multi-center Ambisonics Encoding](papers/arxiv-2611-10561v1--24c3e5794c3d.md)         | arxiv  |
 | 2026-11-05T02:56:11+00:00 | arxiv:2611.07361v1 | [Design of a Speech Enhancement-Based Deep Semantic Autoencoder for Wireless Communications](papers/arxiv-2611-07361v1--871fc7f3e54a.md)                                       | arxiv  |
-| 2026-11-04T11:05:33+00:00 | arxiv:2611.06345v1 | [The Hearpiece Database of Binaural Room Impulse Responses and Driver Responses on KEMAR](papers/arxiv-2611-06345v1--1d9ecad03095.md)                                          | arxiv  |
-| 2026-10-31T15:07:41+00:00 | arxiv:2611.01023v1 | [Continual Residual Memory for Gradient-Free Test-Time Adaptation in Speech Enhancement](papers/arxiv-2611-01023v1--ef3c3c68a54e.md)                                           | arxiv  |
-| 2026-10-28T10:40:26+00:00 | arxiv:2610.38619v1 | [MiDiff: MIDI-Conditioned Diffusion Models for Drum Audio Enhancement](papers/arxiv-2610-38619v1--74b89f0c39ca.md)                                                             | arxiv  |
 
 <!-- papers-index:end -->
 
