@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a08d8c-e1fe-736a-b232-c6a6ae947202
 
 # Papers
 
-The 30 most recent of 1865 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1866 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                          | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-30T17:27:56+00:00 | arxiv:2612.48919v1 | [SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays](papers/arxiv-2612-48919v1--9e2eda5265f0.md)                                     | arxiv  |
 | 2026-12-28T15:02:41+00:00 | arxiv:2612.44976v1 | [REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers](papers/arxiv-2612-44976v1--ea7bde90a533.md)                                        | arxiv  |
 | 2026-12-28T03:26:12+00:00 | arxiv:2612.44178v1 | [Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation](papers/arxiv-2612-44178v1--a4686202e84e.md)                                      | arxiv  |
 | 2026-12-28T02:09:59+00:00 | arxiv:2612.44109v1 | [ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds](papers/arxiv-2612-44109v1--642ef648670e.md)                                                       | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 1865 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-09T14:41:24+00:00 | arxiv:2611.12493v1 | [Textraction: Unified Text-Guided Speaker Extraction and Enhancement for Single- and Multi-Channel Audio](papers/arxiv-2611-12493v1--821abfd041be.md)                          | arxiv  |
 | 2026-11-08T04:38:22+00:00 | arxiv:2611.11130v1 | [Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching](papers/arxiv-2611-11130v1--620834954577.md)                                      | arxiv  |
 | 2026-11-07T08:05:00+00:00 | arxiv:2611.10561v1 | [BAmbiDrop: Array-Agnostic Speech Enhancement with Zero-Shot binaural Reproduction using Multi-center Ambisonics Encoding](papers/arxiv-2611-10561v1--24c3e5794c3d.md)         | arxiv  |
-| 2026-11-05T02:56:11+00:00 | arxiv:2611.07361v1 | [Design of a Speech Enhancement-Based Deep Semantic Autoencoder for Wireless Communications](papers/arxiv-2611-07361v1--871fc7f3e54a.md)                                       | arxiv  |
 
 <!-- papers-index:end -->
 
